@@ -1,4 +1,5 @@
-# Hadoop
+# Word Count / Tokenizer
+### Descripcion
 Este proyecto fue realizado para la clase de Concurrencia y Sistemas Distribuidos. El objetivo de la aplicación, es aprender el uso de Map/Reduce en un sistema de archivos distribuidos de Hadoop, desarrollando conocimientos básicos sobre cómo encontrar conjuntos de elementos frecuentes para realizar posteriores análisis para minería de datos. Se hará uso de dos aplicaciones: WordCount, Frequencyanalysis.
 
 ## DATASET
@@ -11,6 +12,17 @@ Este conjunto de datos contiene todas las historias y frases de Hacker News desd
 ***
 ## Para compilar el programa
 
+#### Compilar
+
+hadoop com.sun.tools.javac.Main WordCount.java 
+
+jar cf wc.jar WordCount*.class
+
+#### Ejecutar
+
+../bin/hadoop jar wc.jar WordCount -Dwordcount.case.sensitive=false ./input ./output
+
+***
 
 ## Tecnologias utilizadas
 
