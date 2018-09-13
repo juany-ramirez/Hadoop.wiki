@@ -27,6 +27,8 @@ jar cf wc.jar WordCount*.class
 En cada version se encuentran shell scripts para realizar las tareas de compilado y ejecucion.
 #### Ejecutar
 chmod 777 ./run-forest.sh //para hacer publico el script
+
+***
 ./run-forest.sh //para ejecutar
 
 ## Tecnologias utilizadas
