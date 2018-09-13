@@ -23,6 +23,11 @@ jar cf wc.jar WordCount*.class
 ../bin/hadoop jar wc.jar WordCount -Dwordcount.case.sensitive=false ./input ./output
 
 ***
+## Para compilar y ejecutar
+En cada version se encuentran shell scripts para realizar las tareas de compilado y ejecucion.
+#### Ejecutar
+chmod 777 ./run-forest.sh //para hacer publico el script
+./run-forest.sh //para ejecutar
 
 ## Tecnologias utilizadas
 
